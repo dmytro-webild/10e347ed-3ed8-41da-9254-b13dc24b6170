@@ -73,7 +73,7 @@ export default function HomePage() {
             { text: "Get Free Estimate", href: "#contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=1"
           imageAlt="Professional tree service crew safely removing large tree"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -106,35 +106,35 @@ export default function HomePage() {
               id: "1",
               title: "Tree Removal",
               tags: ["Safe", "Professional"],
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=1",
               imageAlt: "Professional tree removal",
             },
             {
               id: "2",
               title: "Tree Trimming & Pruning",
               tags: ["Health", "Safety"],
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=2",
               imageAlt: "Expert tree trimming",
             },
             {
               id: "3",
               title: "Stump Grinding",
               tags: ["Complete", "Restoration"],
-              imageSrc: "http://img.b2bpic.net/free-photo/man-lumberjack-outside_1303-8999.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/man-lumberjack-outside_1303-8999.jpg?_wi=1",
               imageAlt: "Professional stump grinding",
             },
             {
               id: "4",
               title: "Storm Damage Cleanup",
               tags: ["Emergency", "24/7"],
-              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=1",
               imageAlt: "Storm damage emergency service",
             },
             {
               id: "5",
               title: "Emergency Tree Service",
               tags: ["Urgent", "Available"],
-              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=2",
               imageAlt: "Emergency tree removal",
             },
           ]}
@@ -156,7 +156,7 @@ export default function HomePage() {
               price: "Professional & Trusted",
               rating: 5,
               reviewCount: "Certified",
-              imageSrc: "http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=2",
               imageAlt: "Professional crew",
             },
             {
@@ -166,7 +166,7 @@ export default function HomePage() {
               price: "Within Hours",
               rating: 5,
               reviewCount: "Guaranteed",
-              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=3",
               imageAlt: "Emergency service",
             },
             {
@@ -176,7 +176,7 @@ export default function HomePage() {
               price: "Competitive Rates",
               rating: 5,
               reviewCount: "Transparent",
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=3",
               imageAlt: "Value pricing",
             },
           ]}
@@ -197,7 +197,7 @@ export default function HomePage() {
               name: "Scott L.",
               handle: "Nashville Homeowner",
               testimonial: "Carlos and his team did an outstanding job after the Nashville ice storm. They removed damaged trees quickly and safely. Highly recommend!",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-customer-service-week-horizontal-banner-template_23-2149603682.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/flat-customer-service-week-horizontal-banner-template_23-2149603682.jpg?_wi=1",
               imageAlt: "Scott L.",
             },
             {
@@ -205,7 +205,7 @@ export default function HomePage() {
               name: "Teresa Q.",
               handle: "Brentwood Resident",
               testimonial: "Fantastic job cutting two trees near our shed. The crew was professional and the cleanup was perfect. Great service!",
-              imageSrc: "http://img.b2bpic.net/free-photo/charming-student-girl-good-mood-relaxing-home_343059-139.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/charming-student-girl-good-mood-relaxing-home_343059-139.jpg?_wi=1",
               imageAlt: "Teresa Q.",
             },
             {
@@ -213,7 +213,7 @@ export default function HomePage() {
               name: "Sarah G.",
               handle: "Madison Customer",
               testimonial: "Great service and excellent pricing. The work was done within 24 hours. They were courteous and efficient throughout.",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-businessman-showing-thumb-up_1262-3024.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-businessman-showing-thumb-up_1262-3024.jpg?_wi=1",
               imageAlt: "Sarah G.",
             },
             {
@@ -221,7 +221,7 @@ export default function HomePage() {
               name: "Michael R.",
               handle: "Antioch Resident",
               testimonial: "Emergency tree removal after the storm. Fast, professional, and safe. Would call them again without hesitation.",
-              imageSrc: "http://img.b2bpic.net/free-psd/business-corporation-template-design_23-2151420932.jpg",
+              imageSrc: "http://img.b2bpic.net/free-psd/business-corporation-template-design_23-2151420932.jpg?_wi=1",
               imageAlt: "Michael R.",
             },
             {
@@ -229,7 +229,7 @@ export default function HomePage() {
               name: "Jennifer H.",
               handle: "Hermitage Homeowner",
               testimonial: "Best tree service company in Nashville. Fair prices, professional crew, and they cleaned up everything. Highly satisfied.",
-              imageSrc: "http://img.b2bpic.net/free-photo/it-was-hard-very-effective-day-work_329181-15213.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/it-was-hard-very-effective-day-work_329181-15213.jpg?_wi=1",
               imageAlt: "Jennifer H.",
             },
             {
@@ -237,7 +237,7 @@ export default function HomePage() {
               name: "David K.",
               handle: "Mount Juliet Customer",
               testimonial: "Called for emergency service on a Sunday. They arrived within hours and handled everything perfectly. Outstanding service!",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-smiling-young-woman-pointing-camera_74855-4351.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-smiling-young-woman-pointing-camera_74855-4351.jpg?_wi=1",
               imageAlt: "David K.",
             },
           ]}
@@ -259,7 +259,7 @@ export default function HomePage() {
             { text: "Schedule Service Today", href: "tel:+1-615-568-9651" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=3"
           imageAlt="Nashville service area coverage"
           useInvertedBackground={false}
         />
@@ -274,7 +274,7 @@ export default function HomePage() {
           description="Call Sky Tree Services now for a free estimate. Our team is available 24/7 for emergency tree removal and storm damage cleanup."
           background={{ variant: "sparkles-gradient" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=4"
           imageAlt="Professional tree service"
           mediaAnimation="slide-up"
           mediaPosition="right"

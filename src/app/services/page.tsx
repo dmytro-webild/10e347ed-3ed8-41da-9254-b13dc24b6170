@@ -50,28 +50,28 @@ export default function ServicesPage() {
               id: "1",
               title: "Tree Removal",
               tags: ["Safe", "Professional"],
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=4",
               imageAlt: "Professional tree removal",
             },
             {
               id: "2",
               title: "Tree Trimming & Pruning",
               tags: ["Health", "Safety"],
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=5",
               imageAlt: "Expert tree trimming",
             },
             {
               id: "3",
               title: "Stump Grinding",
               tags: ["Complete", "Restoration"],
-              imageSrc: "http://img.b2bpic.net/free-photo/man-lumberjack-outside_1303-8999.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/man-lumberjack-outside_1303-8999.jpg?_wi=2",
               imageAlt: "Professional stump grinding",
             },
             {
               id: "4",
               title: "Storm Damage Cleanup",
               tags: ["Emergency", "24/7"],
-              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=4",
               imageAlt: "Storm damage emergency service",
             },
           ]}
@@ -93,7 +93,7 @@ export default function ServicesPage() {
               price: "Professional Standards",
               rating: 5,
               reviewCount: "Qualified",
-              imageSrc: "http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=5",
               imageAlt: "Expert crew",
             },
             {
@@ -103,7 +103,7 @@ export default function ServicesPage() {
               price: "Full Coverage",
               rating: 5,
               reviewCount: "Protected",
-              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=5",
               imageAlt: "Safety standards",
             },
             {
@@ -113,7 +113,7 @@ export default function ServicesPage() {
               price: "Always Ready",
               rating: 5,
               reviewCount: "Reliable",
-              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/senior-mows-grass-yard-with-lawn-mower_1157-29769.jpg?_wi=6",
               imageAlt: "Emergency response",
             },
           ]}
@@ -138,7 +138,7 @@ export default function ServicesPage() {
             },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=6"
           imageAlt="Nashville metro service area"
           useInvertedBackground={false}
         />

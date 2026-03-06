@@ -53,7 +53,7 @@ export default function AboutPage() {
             { text: "Get Free Estimate", href: "tel:+1-615-568-9651" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=7"
           imageAlt="Sky Tree Services team"
           useInvertedBackground={false}
         />
@@ -85,7 +85,7 @@ export default function AboutPage() {
               name: "Scott L.",
               handle: "Nashville Homeowner",
               testimonial: "Carlos and his team did an outstanding job after the Nashville ice storm. They removed damaged trees quickly and safely. Highly recommend!",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-customer-service-week-horizontal-banner-template_23-2149603682.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/flat-customer-service-week-horizontal-banner-template_23-2149603682.jpg?_wi=2",
               imageAlt: "Scott L.",
             },
             {
@@ -93,7 +93,7 @@ export default function AboutPage() {
               name: "Teresa Q.",
               handle: "Brentwood Resident",
               testimonial: "Fantastic job cutting two trees near our shed. The crew was professional and the cleanup was perfect. Great service!",
-              imageSrc: "http://img.b2bpic.net/free-photo/charming-student-girl-good-mood-relaxing-home_343059-139.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/charming-student-girl-good-mood-relaxing-home_343059-139.jpg?_wi=2",
               imageAlt: "Teresa Q.",
             },
             {
@@ -101,7 +101,7 @@ export default function AboutPage() {
               name: "Sarah G.",
               handle: "Madison Customer",
               testimonial: "Great service and excellent pricing. The work was done within 24 hours. They were courteous and efficient throughout.",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-businessman-showing-thumb-up_1262-3024.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-mature-businessman-showing-thumb-up_1262-3024.jpg?_wi=2",
               imageAlt: "Sarah G.",
             },
             {
@@ -109,7 +109,7 @@ export default function AboutPage() {
               name: "Michael R.",
               handle: "Antioch Resident",
               testimonial: "Emergency tree removal after the storm. Fast, professional, and safe. Would call them again without hesitation.",
-              imageSrc: "http://img.b2bpic.net/free-psd/business-corporation-template-design_23-2151420932.jpg",
+              imageSrc: "http://img.b2bpic.net/free-psd/business-corporation-template-design_23-2151420932.jpg?_wi=2",
               imageAlt: "Michael R.",
             },
             {
@@ -117,7 +117,7 @@ export default function AboutPage() {
               name: "Jennifer H.",
               handle: "Hermitage Homeowner",
               testimonial: "Best tree service company in Nashville. Fair prices, professional crew, and they cleaned up everything. Highly satisfied.",
-              imageSrc: "http://img.b2bpic.net/free-photo/it-was-hard-very-effective-day-work_329181-15213.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/it-was-hard-very-effective-day-work_329181-15213.jpg?_wi=2",
               imageAlt: "Jennifer H.",
             },
             {
@@ -125,7 +125,7 @@ export default function AboutPage() {
               name: "David K.",
               handle: "Mount Juliet Customer",
               testimonial: "Called for emergency service on a Sunday. They arrived within hours and handled everything perfectly. Outstanding service!",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-smiling-young-woman-pointing-camera_74855-4351.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-smiling-young-woman-pointing-camera_74855-4351.jpg?_wi=2",
               imageAlt: "David K.",
             },
           ]}
