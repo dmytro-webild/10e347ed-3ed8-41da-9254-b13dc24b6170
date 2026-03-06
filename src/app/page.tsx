@@ -67,8 +67,8 @@ export default function HomePage() {
           tagIcon={Shield}
           tagAnimation="slide-up"
           buttons={[
-            { text: "Call Now: 615-568-9651", href: "tel:+1-615-568-9651" },
             { text: "Get Free Estimate", href: "#contact" },
+            { text: "Call Now: 615-568-9651", href: "tel:+1-615-568-9651" },
           ]}
           buttonAnimation="slide-up"
           imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=1"
