@@ -51,7 +51,7 @@ export default function ContactPage() {
           description="Call Sky Tree Services now for a free estimate or emergency assistance. Our professional team is available 24/7 to help with any tree service needs in the Nashville area."
           background={{ variant: "sparkles-gradient" }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/soft-focus-log-sawing-german-wedding-tradition-prove-strength-teamwork-as-couple_181624-58771.jpg?_wi=8"
           imageAlt="Professional tree service"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -72,7 +72,7 @@ export default function ContactPage() {
             { text: "Call Now: 615-568-9651", href: "tel:+1-615-568-9651" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/pile-firewood-park-with-beautiful-green-trees_181624-31074.jpg?_wi=6"
           imageAlt="Nashville service area"
           useInvertedBackground={false}
         />
